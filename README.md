@@ -8,7 +8,7 @@ A lightweight machine learning project for classifying weather images (e.g., *su
 
 - **Transfer Learning with Img2Vec** – converts images into 512/2048-dimensional feature vectors.  
 - **Random Forest Classifier** – a fast and robust model for classification tasks.  
-- **Accuracy Evaluation** – uses `scikit-learn`’s `accuracy_score` on validation data.  
+- **Accuracy Evaluation** – uses `scikit-learn` `accuracy_score` on validation data.  
 - **Model Persistence** – saves the trained model as a `.p` (pickle) file for later use.  
 - **Easy Inference** – predict a new image with a single line of code.
 
